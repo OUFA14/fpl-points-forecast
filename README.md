@@ -4,7 +4,7 @@ A gameweek-by-gameweek forecast of Fantasy Premier League points, published as o
 self-contained HTML card: a forecast for every player, a legal model XI on a pitch, expected
 goals for each fixture, and a five-gameweek fixture-difficulty view.
 
-![The gameweek 17 card](card.png)
+![The gameweek 17 card](fpl-card-gw17.png)
 
 ## What it forecasts
 
